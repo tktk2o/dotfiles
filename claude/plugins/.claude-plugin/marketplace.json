@@ -1,0 +1,5 @@
+{
+  "name": "tktk2o-dotfiles",
+  "owner": { "name": "tktk2o" },
+  "plugins": [{ "name": "dracula", "source": "./dracula" }]
+}

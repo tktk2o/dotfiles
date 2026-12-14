@@ -1,0 +1,7 @@
+{
+  "name": "dracula",
+  "version": "0.2.0",
+  "description": "Dracula look and status bar (model, branch, context, rate limits, cost)",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

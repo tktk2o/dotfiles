@@ -148,7 +148,13 @@ Neovim leader keys: `<leader>gdo` / `<leader>gdc` / `<leader>gdh` (diffview.nvim
 
 ### Theme
 
-Dracula color scheme across all tools (tmux, starship, Ghostty, Neovim).
+Dracula color scheme across all tools (tmux, starship, Ghostty, Neovim, and the Claude desktop app).
+
+The desktop app's look and status bar are a mod, `claude/plugins/dracula/`, served from
+`claude/plugins/` as a directory marketplace (`tktk2o-dotfiles`, declared in
+`claude/settings.json`'s `extraKnownMarketplaces`). A directory marketplace is read in
+place, so edit the files and run `/reload-plugins` — no reinstall. Check with
+`claude plugin validate claude/plugins`.
 
 ## Key Tools
 
