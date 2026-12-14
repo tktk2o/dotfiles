@@ -1,6 +1,6 @@
 [tools]
 go = "latest"
-node = "latest"
+node = "lts"
 qdns = "latest"
 "npm:ccusage" = "latest"
 
