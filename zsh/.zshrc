@@ -87,8 +87,12 @@ unset _sheldon_cache _sheldon_stale _f
 
 # mise (deferred if possible)
 if command -v mise &>/dev/null; then
+  # Shims first: GUI apps (Claude desktop) snapshot PATH before the deferred activate runs.
+  export PATH="$HOME/.local/share/mise/shims:$PATH"
   if (( $+functions[zsh-defer] )); then
-    zsh-defer eval "$(mise activate zsh)"
+    # -c: activate の出力は生成時点の PATH を固定値で持つ。ここで展開すると、
+    # この後に足す PATH（.rd/bin, pnpm）が遅延 eval で消える。
+    zsh-defer -c 'eval "$(mise activate zsh)"'
   else
     eval "$(mise activate zsh)"
   fi
