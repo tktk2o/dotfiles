@@ -35,6 +35,8 @@ brew "uv"
 brew "zoxide"
 
 # Casks
+cask "1password"
+cask "1password-cli"
 cask "aws-vault-binary"
 cask "font-monaspace-nf"
 cask "ngrok"
