@@ -38,7 +38,10 @@ jira_write_kind() {
         read -r first second _ <<<"$seg"
         [ "$first" = "jira" ] || continue
         case "$second" in
-            create) printf 'create'; return 0 ;;
+            create)
+                printf 'create'
+                return 0
+                ;;
             edit) kind="edit" ;;
         esac
     done <<<"$(printf '%s' "$1" | tr '|&;' '\n')"
