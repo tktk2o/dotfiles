@@ -349,6 +349,10 @@ be blocked anyway). It denies or warns on, in order of the rules above:
   denies. Ported from `iwasa-kosui/dotfiles`' `context-guard.ts` (bun) to
   bash+jq; thresholds raised well past its 50k because auto-compact stays on
   here and the main model's large context window makes growth otherwise silent.
+- A fourth hook, `claude/hooks/jira-conventions.sh`, nudges via `additionalContext`
+  before `jira create` (every time) and `jira edit` (once per session and agent) to
+  read the untracked `~/.claude/local/jira.md` first. Unlike `scan-budget.sh` it
+  also fires for subagents, and it is silent when that file is missing. Never denies.
 
 Legitimate bypass: the hook only inspects the literal command string / `file_path`,
 so there is no override flag by design — if a denial is wrong, do the equivalent

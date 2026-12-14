@@ -200,6 +200,10 @@
           {
             "type": "command",
             "command": "bash ~/.claude/hooks/scan-budget.sh"
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/jira-conventions.sh"
           }
         ]
       },
