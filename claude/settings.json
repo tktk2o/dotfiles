@@ -289,6 +289,12 @@
         "source": "github",
         "repo": "anthropics/claude-plugins-official"
       }
+    },
+    "tktk2o-dotfiles": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/takuto_kato/src/github.com/tktk2o/dotfiles/claude/plugins"
+      }
     }
   },
   "language": "japanese",
